@@ -1,5 +1,5 @@
 YouTube: v21.47.483-BETA
 Google Photos: v8.2.1.1030128190
 
-Patches: MorpheApp/MorphePatches 2.5.0-dev.7.mpp
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/v2.5.0-dev.7)
+Patches: MorpheApp/MorphePatches 2.5.0-dev.8.mpp
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/v2.5.0-dev.8)
