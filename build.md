@@ -1,4 +1,4 @@
 YT Music: v9.49.51
 
-Patches: MorpheApp/patches 2.6.0-dev.6.mpp
-[Changelog](https://github.com/MorpheAppmorphe-patches/releases/v2.6.0-dev.6)
+Patches: MorpheApp/patches 2.6.0-dev.7.mpp
+[Changelog](https://github.com/MorpheAppmorphe-patches/releases/v2.6.0-dev.7)
