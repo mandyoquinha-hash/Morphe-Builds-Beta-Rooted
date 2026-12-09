@@ -1,4 +1,4 @@
-YouTube: v21.49.124-BETA
+YouTube: v21.49.127-BETA
 
-Patches: MorpheApp/MorphePatches 2.6.0-dev.4.mpp
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/v2.6.0-dev.4)
+Patches: MorpheApp/MorphePatches 2.6.0-dev.7.mpp
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/v2.6.0-dev.7)
