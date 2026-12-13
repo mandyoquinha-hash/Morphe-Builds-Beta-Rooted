@@ -1,4 +1,4 @@
-YouTube: v21.50.521-BETA
+YouTube: v21.50.522-BETA
 
-Patches: MorpheApp/MorphePatches 2.6.0-dev.11.mpp
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/v2.6.0-dev.11)
+Patches: MorpheApp/MorphePatches 2.6.0-dev.13.mpp
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/v2.6.0-dev.13)
