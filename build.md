@@ -1,5 +1,5 @@
 YT Music: v9.51.51
 Reddit: v2026.52.0
 
-Patches: MorpheApp/patches v2.9.0-dev.6.mpp
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.6)
+Patches: MorpheApp/patches v2.9.0-dev.7.mpp
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.7)
